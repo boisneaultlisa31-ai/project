@@ -1,0 +1,46 @@
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.card img {
+  width: 120px;
+}
+
+.card h3 {
+  margin-left: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.cards .card {
+  flex-basis: 250px;
+  flex-grow: 1;
+  margin: 10px;
+}
+.about-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.about-text {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-text h3 {
+  margin: 0;
+}
+
+.about-text p {
+  margin: 0;
+}
